@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | BB Construction Work</title>
+  <meta name="description" content="Photo gallery of construction, interiors, exteriors, and site work by BB Construction Work." />
+  <link rel="icon" href="assets/img/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.jpg" alt="BB Construction Work logo" />
+        <span class="brand-text"><strong>BB Construction</strong><span>Work • Mandideep</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="about.html" data-i18n="navAbout">About Us</a>
+        <a href="services.html" data-i18n="navServices">Services</a>
+        <a href="projects.html" data-i18n="navProjects">Projects</a>
+        <a class="active" href="gallery.html" data-i18n="navGallery">Gallery</a>
+        <a href="contact.html" data-i18n="navContact">Contact Us</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle"><button type="button" data-lang="en" class="active">EN</button><button type="button" data-lang="hi">हिं</button></div>
+        <a class="btn btn-gold" href="contact.html" data-i18n="quote">Get a Quote</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="page-hero-media"><img src="assets/img/gallery-1.jpg" alt="Finished interior gallery" /></div>
+      <div class="container page-hero-content">
+        <p class="eyebrow">Gallery • फोटो एवं वीडियो</p>
+        <h1>Photos from site and finish.</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="gallery-grid">
+          <button class="gallery-item" type="button" data-full="assets/img/gallery-1.jpg"><img src="assets/img/gallery-1.jpg" alt="Finished living interior" /></button>
+          <button class="gallery-item" type="button" data-full="assets/img/gallery-2.jpg"><img src="assets/img/gallery-2.jpg" alt="Modern home interior" /></button>
+          <button class="gallery-item" type="button" data-full="assets/img/gallery-3.jpg"><img src="assets/img/gallery-3.jpg" alt="House exterior detail" /></button>
+          <button class="gallery-item" type="button" data-full="assets/img/gallery-4.jpg"><img src="assets/img/gallery-4.jpg" alt="Residential elevation" /></button>
+          <button class="gallery-item" type="button" data-full="assets/img/gallery-5.jpg"><img src="assets/img/gallery-5.jpg" alt="Home architecture" /></button>
+          <button class="gallery-item" type="button" data-full="assets/img/gallery-6.jpg"><img src="assets/img/gallery-6.jpg" alt="Interior finishing" /></button>
+          <button class="gallery-item" type="button" data-full="assets/img/rcc.jpg"><img src="assets/img/rcc.jpg" alt="RCC site work" /></button>
+          <button class="gallery-item" type="button" data-full="assets/img/renovation.jpg"><img src="assets/img/renovation.jpg" alt="Renovation work" /></button>
+          <button class="gallery-item" type="button" data-full="assets/img/commercial.jpg"><img src="assets/img/commercial.jpg" alt="Commercial building" /></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image">
+    <button type="button" aria-label="Close">×</button>
+    <img alt="" />
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>BB CONSTRUCTION WORK</strong><p data-i18n="footerBlurb">Residential and commercial construction in Mandideep, Bhopal, and nearby areas.</p></div>
+      <div><h3>Pages</h3><p><a href="about.html">About Us</a></p><p><a href="services.html">Services</a></p><p><a href="projects.html">Projects</a></p><p><a href="gallery.html">Gallery</a></p></div>
+      <div><h3>Contact</h3><p><a data-phone href="tel:+917697102566">+91 76971 02566</a></p><p><a data-email href="mailto:info@bbconstructionwork.com">info@bbconstructionwork.com</a></p><p data-address>Mandideep, Bhopal, Madhya Pradesh</p></div>
+      <div><h3>Website</h3><p>BBConstructionWork.com</p><p>Hindi + English</p></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 BB Construction Work. <span data-i18n="rights">All rights reserved.</span></span><span>Mandideep • Bhopal</span></div>
+  </footer>
+  <a class="whatsapp-float" data-whatsapp href="https://wa.me/917697102566" aria-label="Chat on WhatsApp">✆</a>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
